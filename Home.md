@@ -24,6 +24,8 @@ The 'e' flag specifies the extensions that will be considered as zip directories
 
 
 Examples
+
+
 `java -jar nzip.jar -c list -s readme.zip  optional -e zip,war
 
 
