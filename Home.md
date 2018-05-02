@@ -33,3 +33,8 @@ java -jar nzip.jar -c extract -s "C:\project\readme.zip" -t readme optional -e z
 
 
 java -jar nzip.jar -c compress -s readme -t "C:\project\readme.zip"  optional -e zip -u .nz
+
+
+for any issues or questions, please email at opensource.nzip@gmail.com
+I will try to respond as quickly as I can.
+I w
